@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ian Ma — Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@300;400;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="dot"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<!-- Mobile nav -->
+<div class="mobile-nav" id="mobileNav">
+    <button class="close-mobile" id="closeNav">×</button>
+    <a href="#home" onclick="closeMobileNav()">Home</a>
+    <a href="#about" onclick="closeMobileNav()">About</a>
+    <a href="#services" onclick="closeMobileNav()">Services</a>
+    <a href="#projects" onclick="closeMobileNav()">Projects</a>
+    <a href="#contact" onclick="closeMobileNav()">Contact</a>
+</div>
+
+<!-- Nav -->
+<nav>
+    <a href="#home" class="nav-logo">Ian<span>.</span>Ma</a>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+        <div class="status-dot"></div>
+        Available for work
+    </div>
+    <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<!-- Hero -->
+<section id="home">
+    <div class="hero-left">
+        <div class="hero-index">— <span>001</span> / Introduction</div>
+        <h1 class="hero-name">
+            Ian<br><span class="accent">Ayilo.</span>
+        </h1>
+        <p class="hero-tagline">Full Stack Developer</p>
+        <p class="hero-desc">
+            Building digital products with sharp code and sharp edges. 
+            React, Node.js, and everything in between — crafted for real impact.
+        </p>
+        <div class="hero-cta">
+            <a href="#projects" class="btn-acid">
+                View Projects <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn-ghost">
+                Let's Talk <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+        <div class="hero-scroll">Scroll</div>
+    </div>
+    <div class="hero-right">
+        <img src="images/IMG_0018.JPG__1_-removebg-preview.png" alt="Ian Ma">
+        <div class="hero-overlay-text">
+        </div>
+    </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-strip">
+    <div class="marquee-track">
+        <div class="marquee-item">React.js <span>✦</span> Node.js <span>✦</span> MongoDB <span>✦</span> Python <span>✦</span> Responsive Design <span>✦</span> UI/UX <span>✦</span> REST APIs <span>✦</span> Git & GitHub <span>✦</span></div>
+        <div class="marquee-item">React.js <span>✦</span> Node.js <span>✦</span> MongoDB <span>✦</span> Python <span>✦</span> Responsive Design <span>✦</span> UI/UX <span>✦</span> REST APIs <span>✦</span> Git & GitHub <span>✦</span></div>
+    </div>
+</div>
+
+<!-- About -->
+<section id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-left reveal">
+                <div class="about-img-wrap">
+                    <img src="images/IMG_20240408_222653_564.jpg" alt="Ian Ma">
+                    <div class="img-label">Based in Nairobi, Kenya</div>
+                </div>
+            </div>
+            <div class="about-right">
+                <p class="section-label">— 002 / About</p>
+                <h2 class="section-title reveal">Who<br>I Am.</h2>
+                <p class="about-bio reveal reveal-delay-1">
+                    I'm a <strong>Full Stack Developer</strong> with a passion for turning complex problems 
+                    into elegant digital solutions. Trained at <strong>Moringa School</strong> and sharpened 
+                    through real-world experience, I build things that work — and look like they mean it.
+                </p>
+                <div class="skills-grid reveal reveal-delay-2">
+                    <div class="skill-group">
+                        <h4>Frontend</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React.js</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Backend</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Tools</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Webpack</span>
+                            <span class="skill-tag">VS Code</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Design</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">UI/UX</span>
+                            <span class="skill-tag">Responsive</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-row reveal reveal-delay-3">
+                    <div class="stat-item">
+                        <div class="stat-num">2+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">10+</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">∞</div>
+                        <div class="stat-label">Lines of Code</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <div class="container">
+        <p class="section-label">— 003 / Services</p>
+        <h2 class="section-title reveal">What<br>I Do.</h2>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-num">01</div>
+                <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Full-featured applications from backend APIs to pixel-perfect frontends. Scalable, maintainable, and built to last.</p>
+                <div class="service-stack">React · Node.js · Express · MongoDB</div>
+            </div>
+            <div class="service-card reveal reveal-delay-1">
+                <div class="service-num">02</div>
+                <div class="service-icon"><i class="fa-solid fa-paintbrush"></i></div>
+                <h3>Web Design</h3>
+                <p>Interfaces that don't just look good — they feel right. User-centric design that drives engagement and retains.</p>
+                <div class="service-stack">UI/UX · Figma · Design Systems</div>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+                <div class="service-num">03</div>
+                <div class="service-icon"><i class="fa-solid fa-mobile"></i></div>
+                <h3>Responsive Design</h3>
+                <p>Every screen size, every device, flawless. Mobile-first approach ensuring your users get the best experience.</p>
+                <div class="service-stack">Mobile-First · Adaptive · Cross-Browser</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <div class="container">
+        <p class="section-label">— 004 / Projects</p>
+        <h2 class="section-title reveal">Selected<br>Work.</h2>
+        <div class="projects-list">
+
+            <a href="https://expense-tracker-five-gold.vercel.app" target="_blank" class="project-row reveal">
+                <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"><i class="fas fa-chart-pie"></i></div>
+                <div class="project-num">01</div>
+                <div class="project-info">
+                    <h3>Expense Tracker</h3>
+                    <p>Financial management app with real-time data sync, budget goals & spending visualizations.</p>
+                </div>
+                <div class="project-tags">
+                    <span class="project-tag">HTML</span>
+                    <span class="project-tag">CSS</span>
+                    <span class="project-tag">JavaScript</span>
+                </div>
+                <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+            </a>
+
+            <a href="https://artika-graphic-solutions.vercel.app" target="_blank" class="project-row reveal">
+                <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"><i class="fas fa-palette"></i></div>
+                <div class="project-num">02</div>
+                <div class="project-info">
+                    <h3>Artika Graphics & Design</h3>
+                    <p>Design agency portfolio with modern animations and interactive elements.</p>
+                </div>
+                <div class="project-tags">
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">Framer Motion</span>
+                    <span class="project-tag">Design</span>
+                </div>
+                <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+            </a>
+
+            <a href="https://reuben-analytics-studio.vercel.app" target="_blank" class="project-row reveal">
+                <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"><i class="fas fa-chart-line"></i></div>
+                <div class="project-num">03</div>
+                <div class="project-info">
+                    <h3>Reuben Analytics Studio</h3>
+                    <p>Data analytics consulting portfolio — fast, clean, deployed for performance.</p>
+                </div>
+                <div class="project-tags">
+                    <span class="project-tag">Static Site</span>
+                    <span class="project-tag">HTML/CSS</span>
+                    <span class="project-tag">Analytics</span>
+                </div>
+                <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+            </a>
+
+            <a href="https://build-masters-two.vercel.app" target="_blank" class="project-row reveal">
+                <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"><i class="fas fa-hard-hat"></i></div>
+                <div class="project-num">04</div>
+                <div class="project-info">
+                    <h3>Build Masters</h3>
+                    <p>Construction company showcase with project gallery, services overview, and client inquiries management.</p>
+                </div>
+                <div class="project-tags">
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">Responsive</span>
+                    <span class="project-tag">Construction</span>
+                </div>
+                <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="container">
+        <p class="section-label">— 005 / Contact</p>
+        <h2 class="section-title reveal">Let's<br>Build.</h2>
+        <div class="contact-grid">
+            <div class="contact-left reveal">
+                <a href="mailto:atkingsclouse@gmail.com" class="big-email">ayiloian09@gmail.com</a>
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-location-dot"></i></div>
+                        <div class="contact-detail-text">
+                            <strong>Location</strong>
+                            Nairobi, Kenya
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-detail-text">
+                            <strong>Phone</strong>
+                            +254 0799914446
+                        </div>
+                    </div>
+                </div>
+                <div class="social-row">
+                    <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/ian441" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <form class="contact-form reveal reveal-delay-1" id="contactForm">
+                <div class="form-field">
+                    <label>Your Name</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-field">
+                    <label>Email Address</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-field">
+                    <label>Subject</label>
+                    <input type="text" name="subject" required>
+                </div>
+                <div class="form-field">
+                    <label>Message</label>
+                    <textarea name="message" required></textarea>
+                </div>
+                <div class="form-submit">
+                    <button type="submit" class="btn-acid">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-left">
+        Crafted with <span>♥</span> by Ian Ma — <span id="year"></span>
+    </div>
+    <div class="footer-right">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</footer>
+
+<script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Custom cursor
+    const dot = document.getElementById('dot');
+    const ring = document.getElementById('ring');
+    let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+
+    document.addEventListener('mousemove', e => {
+        mouseX = e.clientX; mouseY = e.clientY;
+        dot.style.left = mouseX + 'px';
+        dot.style.top = mouseY + 'px';
+    });
+
+    function animateRing() {
+        ringX += (mouseX - ringX) * 0.12;
+        ringY += (mouseY - ringY) * 0.12;
+        ring.style.left = ringX + 'px';
+        ring.style.top = ringY + 'px';
+        requestAnimationFrame(animateRing);
+    }
+    animateRing();
+
+    document.querySelectorAll('a, button').forEach(el => {
+        el.addEventListener('mouseenter', () => {
+            ring.style.width = '50px';
+            ring.style.height = '50px';
+            ring.style.borderColor = 'rgba(184,255,71,0.8)';
+        });
+        el.addEventListener('mouseleave', () => {
+            ring.style.width = '32px';
+            ring.style.height = '32px';
+            ring.style.borderColor = 'rgba(184,255,71,0.4)';
+        });
+    });
+
+    // Mobile nav
+    document.getElementById('hamburger').addEventListener('click', () => {
+        document.getElementById('mobileNav').classList.add('open');
+    });
+    document.getElementById('closeNav').addEventListener('click', closeMobileNav);
+    function closeMobileNav() {
+        document.getElementById('mobileNav').classList.remove('open');
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+            if (e.isIntersecting) e.target.classList.add('visible');
+        });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const btn = e.target.querySelector('button[type="submit"]');
+        btn.innerHTML = 'Sent! <i class="fas fa-check"></i>';
+        btn.style.background = '#f0ede4';
+        setTimeout(() => {
+            btn.innerHTML = 'Send Message <i class="fas fa-paper-plane"></i>';
+            btn.style.background = '';
+            e.target.reset();
+        }, 3000);
+    });
+
+    // Nav scroll effect
+    window.addEventListener('scroll', () => {
+        document.querySelector('nav').style.borderBottomColor = 
+            window.scrollY > 50 ? 'rgba(240,237,228,0.15)' : 'rgba(240,237,228,0.08)';
+    });
+</script>
+</body>
+</html>
