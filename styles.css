@@ -910,7 +910,7 @@ footer {
 
 .mobile-nav a {
     font-family: var(--font-head);
-    font-size: 3rem;
+    font-size: 1.5rem;
     font-weight: 800;
     color: var(--chalk);
     text-decoration: none;
@@ -959,8 +959,8 @@ footer {
     .hero-desc { font-size: 0.8rem; max-width: 100%; margin-bottom: 2rem; }
     .hero-cta { gap: 0.8rem; }
     .btn-acid, .btn-ghost { padding: 0.7rem 1.5rem; font-size: 0.65rem; }
-    .hero-right { height: 350px; padding: 1.5rem; }
-    .hero-right img { filter: grayscale(40%) contrast(1.15); opacity: 0.85; }
+    .hero-right { height: 450px; padding: 1.5rem; }
+    .hero-right img { width: 100%; height: 100%; object-fit: contain; filter: grayscale(40%) contrast(1.15); opacity: 0.85; }
     .hero-scroll { display: none; }
 
     .container { padding: 0 1.5rem; }
